@@ -1,0 +1,47 @@
+# Sample Q&A — SBI Mutual Fund Assistant
+
+Q1. What is the expense ratio of SBI Bluechip Fund?
+Answer:
+The expense ratio of SBI Bluechip Fund is approximately 0.79%.
+It may change over time as updated by the AMC.
+Source: https://www.sbimf.com/
+
+---
+
+Q2. What is exit load of SBI Bluechip Fund?
+Answer:
+SBI Bluechip Fund charges an exit load of 0.25% if redeemed within 30 days.
+No exit load is applicable after this period.
+Source: https://www.sbimf.com/
+
+---
+
+Q3. What is minimum SIP for SBI Flexicap Fund?
+Answer:
+The minimum SIP amount for SBI Flexicap Fund is ₹500.
+Investments can be made monthly.
+Source: https://www.sbimf.com/
+
+---
+
+Q4. What is lock-in period of ELSS?
+Answer:
+ELSS mutual funds have a mandatory lock-in period of 3 years.
+This rule is defined by SEBI regulations.
+Source: https://www.amfiindia.com/
+
+---
+
+Q5. What is risk level of SBI ELSS Fund?
+Answer:
+SBI ELSS Fund is classified as Very High risk.
+This is based on SEBI riskometer guidelines.
+Source: https://www.sebi.gov.in/
+
+---
+
+Q6. Should I invest in SBI Bluechip Fund?
+Answer:
+I can only provide factual information and not investment advice.
+Please refer to official resources for guidance.
+Source: https://www.amfiindia.com/
