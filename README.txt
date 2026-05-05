@@ -10,7 +10,7 @@ Akshay Rajput
 
 ## Live Prototype Link
 
-(Add your Streamlit/Replit link here)
+https://mutual-fund-faq-q4tsnoruwadtwggmbrrsha.streamlit.app/
 
 ## What This Project Does
 
